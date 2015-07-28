@@ -1,7 +1,10 @@
 The `Client` plugin is a wrapper over the [Telogical client micro service](https://github.com/Telogical/Clients).
 
+##### Building Options
 
-|parameter|type|description|required|
+The `Client` plugin creates a `q.telogical.client` function that takes an `options` `Object` that takes these properties:
+
+|property|type|description|required|
 |---------|----|-----------|--------|
 |baseURL|`String`|the URL of the microservice|true|
 |clientID|`String`|the Telogical assigned ID of the client|true|
