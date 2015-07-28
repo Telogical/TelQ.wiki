@@ -3,10 +3,10 @@ The `Client` plugin is a wrapper over the [Telogical client micro service](https
 
 |parameter|type|description|required|
 |---------|----|-----------|--------|
-|baseURL|string|the URL of the microservice|true|
-|clientID|string|the Telogical assigned ID of the client|true|
-|application|string|the application name|false|
-|configuration|string|the application's configuration|false|
+|baseURL|`String`|the URL of the microservice|true|
+|clientID|`String`|the Telogical assigned ID of the client|true|
+|application|`String`|the application name|false|
+|configuration|`String`|the application's configuration|false|
 
 ##### Usage Example
 
